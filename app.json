@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "RideHunza",
+    "slug": "ridehunza",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.ridehunza.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.ridehunza.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#176B45",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    }
+  }
+}
